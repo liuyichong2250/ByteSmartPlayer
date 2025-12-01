@@ -1,0 +1,20 @@
+## macOS
+.DS_Store
+
+## Xcode
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+**/xcuserdata/
+**/*.moved-aside
+
+## Build outputs
+build/
+Build/
+DerivedData/
+
+## SwiftPM (if present)
+.swiftpm/
+
+## Logs
+*.log
