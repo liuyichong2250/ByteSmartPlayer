@@ -1,6 +1,9 @@
 # ByteSmartPlayer
 
 ## 概述
+
+<img src="./assets/image-20251201190654793.png" alt="image-20251201190654793" style="zoom:50%;" /><img src="./assets/image-20251201190953282.png" alt="image-20251201190953282" style="zoom:50%;" />
+
 - 视频播放器，支持选择本地视频并播放
 - 集成语音识别，支持中文/英文/双语识别与切换
 - 内置脏话检测与统计，展示词频榜和标签
